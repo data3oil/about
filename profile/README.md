@@ -19,7 +19,7 @@
 | 项目 | 说明 |
 | --- | --- |
 | [factory-ontology](https://github.com/data3oil/factory-ontology) | 工厂本体驱动的数据问答框架。标准库核心路径，本地建模、本地问答，数据不出厂。采用 Apache-2.0 许可证。 |
-| [outbound-pii-bench](https://github.com/data3oil/outbound-pii-bench) | Agent 外发边界 PII 测试集，面向脱敏与拦截的 span 级评测，仅使用合成数据。授权以仓库内 LICENSE 文件为准。 |
+| [outbound-pii-bench](https://github.com/data3oil/outbound-pii-bench) | Agent 外发边界 PII 测试集，面向脱敏与拦截的 span 级评测，仅使用合成数据。代码 Apache-2.0，数据 CC0-1.0。 |
 
 ## 联系方式
 
